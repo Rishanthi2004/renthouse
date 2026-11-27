@@ -1,0 +1,6 @@
+{
+  "name": "Nivasam — Indian House Rental",
+  "description": "Explore thoughtfully selected rental homes across Tamil Nadu and India — independent houses, apartments, villas, and interactive 3D virtual tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
